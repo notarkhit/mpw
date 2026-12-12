@@ -815,7 +815,11 @@ export function App() {
             className="flex items-center shrink-0 hover:opacity-90 transition"
             title="mpw Home"
           >
-            <img src="/mpw-logo.svg" alt="mpw" className="h-6 w-auto" />
+            <img
+              src={`${import.meta.env.BASE_URL}mpw-logo.svg`}
+              alt="mpw"
+              className="h-6 w-auto"
+            />
           </button>
 
           <nav className="hidden md:flex items-center gap-1">
