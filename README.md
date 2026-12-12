@@ -2,7 +2,7 @@
   <img src="public/mpw-logo.svg" alt="mpw" width="220" />
 </p>
 
-# mpw — Media Player Web
+# [mpw](https://notarkhit.github.io/mpw)  Media Player Web
 
 A sleek, local-first media player and library manager for **videos** and **music**, inspired by `mpv`.
 
